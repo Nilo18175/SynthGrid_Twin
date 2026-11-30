@@ -1,0 +1,12 @@
+# Virtuelle Umgebung
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VS Code lokale Einstellungen
+.vscode/
+
+# Windows Dateien
+Thumbs.db
