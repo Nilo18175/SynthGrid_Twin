@@ -41,7 +41,7 @@ Distribution grids are changing as PV systems, batteries and electric vehicles c
 
 ### Phase 3: Dashboard and storage (planned)
 
-- [x] PV integration studies
+- [ ] PV integration studies
 - [ ] PostgreSQL integration
 - [ ] Grafana dashboard
 - [ ] Battery storage model
