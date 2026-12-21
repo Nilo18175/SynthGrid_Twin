@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/synthgrid/__init__.py
+src/synthgrid/basics.py
+src/synthgrid.egg-info/PKG-INFO
+src/synthgrid.egg-info/SOURCES.txt
+src/synthgrid.egg-info/dependency_links.txt
+src/synthgrid.egg-info/requires.txt
+src/synthgrid.egg-info/top_level.txt
+tests/test_basics.py
