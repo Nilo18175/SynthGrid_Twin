@@ -60,15 +60,15 @@ def test_base_values():
 
 
 def test_transformer_z_pu_on_system_base():
-    z = convert_transformer_impedance(S_rT=160e3, u_k=0.06, P_k=2e3, S_B=100e3)
+    z = convert_transformer_impedance(u_complex_pu=0.0125 + 1j * 0.05868, S_B=100e3, S_Tr=160e3)
     assert np.isclose(z.real, 0.0078, atol=1e-4)
     assert np.isclose(z.imag, 0.0367, atol=1e-4)
     assert np.isclose(abs(z), 0.0375, atol=1e-4)
 
 
 def test_transformer_z_pu_basis_change_scales_linearly():
-    z_100k = convert_transformer_impedance(S_rT=160e3, u_k=0.06, P_k=2e3, S_B=100e3)
-    z_1M = convert_transformer_impedance(S_rT=160e3, u_k=0.06, P_k=2e3, S_B=1e6)
+    z_100k = convert_transformer_impedance(u_complex_pu=0.06, S_B=100e3, S_Tr=160e3)
+    z_1M = convert_transformer_impedance(u_complex_pu=0.06, S_B=1e6, S_Tr=160e3)
     assert np.isclose(abs(z_1M), 10 * abs(z_100k))          # 0.375 pu
 
 
