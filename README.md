@@ -74,10 +74,17 @@ pip install -r requirements.txt
 On Linux or macOS, activate with `source .venv/bin/activate` instead.
 
 ## Repository structure
-
 ```text
 SynthGrid_Twin/
-├── Power_System_Tools.ipynb
+├── src/
+│   └── synthgrid/
+│       ├── __init__.py
+│       └── basics.py            # Power, compensation and per-unit functions
+├── tests/
+│   └── test_basics.py           # pytest suite for basics.py
+├── Power_System_Tools.ipynb     # Three-phase power and per-unit basics
+├── Ybus.ipynb                   # 3-bus grid and Ybus (in progress)
+├── pyproject.toml               # Package configuration
 ├── requirements.txt
 ├── .gitignore
 └── README.md
