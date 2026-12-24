@@ -69,6 +69,8 @@ Load and PV forecasting, TabPFN experiments, GIS visualization in QGIS, further 
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+pip install -e .
+pytest
 ```
 
 On Linux or macOS, activate with `source .venv/bin/activate` instead.
@@ -76,14 +78,17 @@ On Linux or macOS, activate with `source .venv/bin/activate` instead.
 ## Repository structure
 ```text
 SynthGrid_Twin/
+├── docs/
+│   └── images/                  # Photos of the hand calculation
 ├── src/
 │   └── synthgrid/
 │       ├── __init__.py
-│       └── basics.py            # Power, compensation and per-unit functions
+│       ├── basics.py            # Power, compensation and per-unit functions
+│       └── ybus.py              # Cable impedance, branch class and Ybus
 ├── tests/
 │   └── test_basics.py           # pytest suite for basics.py
 ├── Power_System_Tools.ipynb     # Three-phase power and per-unit basics
-├── Ybus.ipynb                   # 3-bus grid and Ybus (in progress)
+├── ybus.ipynb                   # 3-bus grid and ybus (in progress)
 ├── pyproject.toml               # Package configuration
 ├── requirements.txt
 ├── .gitignore
