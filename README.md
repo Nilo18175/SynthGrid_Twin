@@ -84,7 +84,7 @@ SynthGrid_Twin/
 │   └── synthgrid/
 │       ├── __init__.py
 │       ├── basics.py            # Power, compensation and per-unit functions
-│       └── ybus.py              # Cable impedance, branch class and Ybus
+│       └── Ybus.py              # Cable impedance, branch class and Ybus
 ├── tests/
 │   └── test_basics.py           # pytest suite for basics.py
 ├── Power_System_Tools.ipynb     # Three-phase power and per-unit basics
@@ -96,3 +96,8 @@ SynthGrid_Twin/
 ```
 
 The structure will grow with each phase.
+
+## Literature
+
+- A. J. Schwab, *Elektroenergiesysteme: Smarte Stromversorgung im Zeitalter der Energiewende*, 7th ed., Springer Vieweg, 2022.
+- D. Oeding, B. R. Oswald, *Elektrische Kraftwerke und Netze*, 8th ed., Springer Vieweg, 2016.
