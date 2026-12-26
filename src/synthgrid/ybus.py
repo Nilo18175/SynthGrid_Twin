@@ -49,3 +49,13 @@ def build_ybus(n_bus: int, branches: list[Branch]) -> np.ndarray:
              y_bus[j, i] -= y / br.tap
              
         return y_bus
+
+# --- Chapter 6: answer to the voltage question -------------------------------------------------
+
+def voltage_drop(z_pu, p_pu, q_pu):
+     """
+     Calculate the voltage drop across the branches from the total impedance, the resistive, and reactive power loads drawn by the customer
+     """
+     delta_v_pu = z_pu.real * p_pu + z_pu.imag * q_pu
+
+     return delta_v_pu

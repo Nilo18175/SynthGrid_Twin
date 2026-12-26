@@ -36,7 +36,9 @@ def calculate_new_power_parameters(U_LL, S, P, Q, cos_phi_new):
     return S_new, P, Q_new, cos_phi_new, phi_new, I_L_new
 
 def required_reactive_power(P, cos_phi_old, cos_phi_new):
-    """Reactive power the capacitor must supply, in var."""
+    """
+    Reactive power the capacitor must supply, in var.
+    """
 
     return P * (np.tan(np.arccos(cos_phi_old)) - np.tan(np.arccos(cos_phi_new)))
 
