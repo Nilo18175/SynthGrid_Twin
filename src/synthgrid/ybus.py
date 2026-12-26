@@ -7,7 +7,12 @@ def cable_Z(R_PER_KM, X_PER_KM, line_length):
     """
     Calculate the cable impendance from the distributed values
     """
-    return (R_PER_KM + 1j * X_PER_KM) * line_length
+    Z_C = (R_PER_KM + 1j * X_PER_KM) * line_length
+
+    if line_length <= 0:
+         raise.ValueError(f"The cable length must be positive")
+    
+    return Z_C
 
 # --- Chapter 4: branch class and Ybus function -------------------------------------------------
 
@@ -35,7 +40,7 @@ def build_ybus(n_bus: int, branches: list[Branch]) -> np.ndarray:
              if not (0 <= i < n_bus and 0 <= j < n_bus):
                   raise ValueError(f"Branch '{br.name}': bus number out of range")
              if i == j:
-                  raise ValueError(f"Branch '{br.name}': from_bus and to_bus must differ")
+                  raise ValueError(f"Branch '{br.name}': start_bus and end_bus must differ")
              if br.z_pu == 0:
                   raise ValueError(f"Branch '{br.name}': zero impedance")
              if br.tap <= 0:
