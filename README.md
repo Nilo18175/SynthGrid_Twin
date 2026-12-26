@@ -27,8 +27,8 @@ Distribution grids are changing as PV systems, batteries and electric vehicles c
 - [x] Power triangle visualization
 - [x] Reactive power compensation
 - [x] Transformer per unit modelling
-- [ ] Basic load flow workflow
-- [ ] Ybus matrix
+- [x] Basic load flow workflow
+- [x] Ybus matrix
 - [ ] Newton-Raphson solver
 - [ ] Validation against pandapower
 
