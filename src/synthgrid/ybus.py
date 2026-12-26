@@ -10,7 +10,7 @@ def cable_Z(R_PER_KM, X_PER_KM, line_length):
     Z_C = (R_PER_KM + 1j * X_PER_KM) * line_length
 
     if line_length <= 0:
-         raise.ValueError(f"The cable length must be positive")
+         raise ValueError(f"The cable length must be positive")
     
     return Z_C
 
